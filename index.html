@@ -1,0 +1,235 @@
+! DOCTYPE html> == $0
+<html lang="pt-BR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo digital do Foodtruck Burgers. Confira hambúrgueres, acompanhamentos, bebidas e sobremesas.">
+  <title>Catálogo Digital - Foodtruck Burgers</title>
+  <link rel="stylesheet" href="index.css">
+</head>
+ <body>
+  <header>
+    <h1>Foodtruck Burgers</h1>
+    <p>Catálogo Digital</p>
+  </header>
+
+  <nav>
+    <ul>
+      <li><a href="#inicio">Início</a></li>
+      <li><a href="#vitrine">Vitrine</a></li>
+      <li><a href="#tabela">Tabela</a></li>
+      <li><a href="#contato">Contato</a></li>
+    </ul>
+  </nav>
+
+  <main>
+    <section id="inicio">
+      <h2>Bem-vindo ao Foodtruck Burgers</h2>
+      <p>Confira nossos hambúrgueres artesanais, acompanhamentos suculentos, bebidas especiais e sobremesas deliciosas.</p>
+    </section>
+
+    <aside>
+      <h3>Combos</h3>
+      <p>Hambúrguer + Batata + Refrigerante por R$35,00</p>
+      <p>Hambúrguer + Batata + Suco Natural por R$36,00</p>
+    </aside>
+
+    <section id="vitrine">
+  <h2>Vitrine de Produtos</h2>
+  <div class="produtos">
+    <article class="card">
+      <figure>
+        <img src="IMG/classico.jpg" alt="Hambúrguer Clássico da Casa">
+        <figcaption>Clássico da Casa</figcaption>
+      </figure>
+      <p>Pão brioche, carne bovina, queijo cheddar, alface, tomate e molho especial.</p>
+      <p class="preco">R$25,00</p>
+    </article>
+
+    <article class="card">
+      <figure>
+        <img src="IMG/barbecue.jpg" alt="Hambúrguer Barbecue Bacon">
+        <figcaption>Barbecue Bacon</figcaption>
+      </figure>
+      <p>Carne bovina, queijo prato, cebola caramelizada, bacon crocante e molho barbecue.</p>
+      <p class="preco">R$28,00</p>
+    </article>
+
+    <article class="card">
+      <figure>
+        <!-- Aqui aplicamos o CSS específico -->
+        <img src="IMG/veggie.jpg" alt="Hambúrguer Veggie Grill">
+        <figcaption>Veggie Grill</figcaption>
+      </figure>
+      <p>Hambúrguer de grão-de-bico e legumes grelhados, queijo vegano e rúcula.</p>
+      <p class="preco">R$26,00</p>
+    </article>
+
+    <article class="card">
+      <figure>
+        <img src="IMG/batata.jpg" alt="Batata Frita Crocante">
+        <figcaption>Batata Frita</figcaption>
+      </figure>
+      <p>Batata frita crocante, temperada com sal especial.</p>
+      <p class="preco">R$12,00</p>
+    </article>
+
+    <article class="card">
+      <figure>
+        <img src="IMG/refrigerante.jpg" alt="Refrigerante Gelado">
+        <figcaption>Refrigerante</figcaption>
+      </figure>
+      <p>Refrigerante gelado em lata ou garrafa.</p>
+      <p class="preco">R$6,00</p>
+    </article>
+
+    <article class="card">
+      <figure>
+        <img src="IMG/suco.jpg" alt="Suco Natural">
+        <figcaption>Suco Natural</figcaption>
+      </figure>
+      <p>Suco natural de frutas frescas.</p>
+      <p class="preco">R$8,00</p>
+    </article>
+  </div>
+</section>
+
+    
+
+  <section id="inicio">
+    
+  </section>
+
+  <aside>
+    
+  </aside>
+
+  <section id="vitrine">
+    
+  </section>
+
+  <section id="tabela">
+   
+  </section>
+
+    <section id="Item">
+  <h2>Lista Itens</h2>
+
+    <form id="formItem">
+    <label for="categoria">Categoria:</label>
+<select id="categoria" required="">
+  <option value="">Selecione</option>
+  <option value="Hambúrguer">Hambúrguer</option>
+  <option value="Acompanhamento">Acompanhamento</option>
+  <option value="Bebida">Bebida</option>
+</select>
+    <label for="nomeItem">Nome:</label>
+    <input id="nomeItem" type="text" required="">
+
+    <label for="preco">Preço:</label>
+    <input id="preco" type="number" step="0.01" required="">
+
+    <button type="submit">Adicionar Item</button>
+  </form>
+
+  <ul id="listaItem"><li class="item-card">
+      <div class="item-info">
+        <input type="checkbox" data-index="0">
+        <span>Hambúrguer - Clássico da Casa (R$25.00)</span>
+      </div>
+      <div class="item-actions">
+        <button class="btn-remover" onclick="removerItem(0)">Remover</button>
+        <button class="btn-editar" onclick="prepararEdicao(0)">Editar</button>
+      </div>
+    </li><li class="item-card">
+      <div class="item-info">
+        <input type="checkbox" data-index="1">
+        <span>Hambúrguer - Barbecue Bacon (R$28.00)</span>
+      </div>
+      <div class="item-actions">
+        <button class="btn-remover" onclick="removerItem(1)">Remover</button>
+        <button class="btn-editar" onclick="prepararEdicao(1)">Editar</button>
+      </div>
+    </li><li class="item-card">
+      <div class="item-info">
+        <input type="checkbox" data-index="2">
+        <span>Hambúrguer - Veggie Grill (R$26.00)</span>
+      </div>
+      <div class="item-actions">
+        <button class="btn-remover" onclick="removerItem(2)">Remover</button>
+        <button class="btn-editar" onclick="prepararEdicao(2)">Editar</button>
+      </div>
+    </li><li class="item-card">
+      <div class="item-info">
+        <input type="checkbox" data-index="3">
+        <span>Acompanhamento - Batata Frita (R$12.00)</span>
+      </div>
+      <div class="item-actions">
+        <button class="btn-remover" onclick="removerItem(3)">Remover</button>
+        <button class="btn-editar" onclick="prepararEdicao(3)">Editar</button>
+      </div>
+    </li><li class="item-card">
+      <div class="item-info">
+        <input type="checkbox" data-index="4">
+        <span>Bebida - Refrigerante (R$6.00)</span>
+      </div>
+      <div class="item-actions">
+        <button class="btn-remover" onclick="removerItem(4)">Remover</button>
+        <button class="btn-editar" onclick="prepararEdicao(4)">Editar</button>
+      </div>
+    </li><li class="item-card">
+      <div class="item-info">
+        <input type="checkbox" data-index="5">
+        <span>Bebida - Suco Natural (R$8.00)</span>
+      </div>
+      <div class="item-actions">
+        <button class="btn-remover" onclick="removerItem(5)">Remover</button>
+        <button class="btn-editar" onclick="prepararEdicao(5)">Editar</button>
+      </div>
+    </li><li class="item-card">
+      <div class="item-info">
+        <input type="checkbox" data-index="6">
+        <span>Bebida - Água (R$4.00)</span>
+      </div>
+      <div class="item-actions">
+        <button class="btn-remover" onclick="removerItem(6)">Remover</button>
+        <button class="btn-editar" onclick="prepararEdicao(6)">Editar</button>
+      </div>
+    </li></ul>
+  <p id="totalComprado">Total dos itens comprados: R$0.00</p>
+</section>
+
+  <section id="contato">
+    
+  </section>
+
+    <section id="contato">
+      <h2>Solicite seu pedido</h2>
+      <form>
+        <fieldset>
+          <legend>Dados Pessoais</legend>
+          <label for="nome">Nome:</label>
+          <input id="nome" name="nome" type="text" required="">
+
+          <label for="email">E-mail:</label>
+          <input id="email" name="email" type="email" required="">
+
+          <label for="telefone">Telefone:</label>
+          <input id="telefone" name="telefone" type="tel">
+        </fieldset>
+
+        <button type="button" id="finalizarPedido">Finalizar Pedido</button>
+
+        <button type="submit">Enviar</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Endereço: Bloco A Lotes 3/4, 70092-900, Brasília - DF, Brasil, ponto de referência: ao lado da Sede da Caixa Econômica Federal</p>
+    <p>Contato: contato@foodtruckburgers.com</p>
+    <p>© 2026 Foodtruck Burgers</p>
+  </footer>
+  <script src="index.js"></script>
+
+
+</body></html>
